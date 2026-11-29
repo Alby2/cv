@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidature - Développeur Full Stack</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .letter-container {
+           
+          height: 297mm;
+          width: 210mm;
+          margin-left: auto;
+          margin-right: auto;
+          background-color: white;
+          overflow: hidden;
+          print-color-adjust: exact;
+          padding: 20px;
+        
+        }
+
+        .header p,
+        .recipient p,
+        .subject p,
+        .body p {
+            margin: 10px 0;
+        }
+
+        .header {
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .recipient {
+            text-align: right;
+            margin-top: 40px;
+            margin-bottom: 50px;
+        }
+
+        .subject {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .body {
+            margin-top: 30px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .body strong {
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        .footer p {
+            text-align: left;
+        }
+
+        .footer .signature {
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="letter-container" id="cv">
+        <div class="header">
+            <p><b>KPONSO D.G Albéricq</b></p>
+            <p>Bénin,Godomey N'Gbeho</p>
+            <p>01 69 67 09 05</p>
+            <p>alby2000kps@gmail.com</p>
+            <p>18 Mars 2025</p>
+        </div>
+
+        <div class="recipient">
+            <p><strong>NUMEXIO</strong></p>
+         
+            <p>contact@numexio.com</p>
+        </div>
+
+        <div class="subject">
+            <p><strong>Objet : Candidature au poste de Développeur Full Stack</strong></p>
+        </div>
+
+        <div class="body">
+            <p>Madame, Monsieur,</p>
+            <p>Développeur Full Stack avec près de 4 ans d’expérience, je maîtrise la conception et le développement d’applications web et mobiles, de la phase d’architecture jusqu’au déploiement. Passionné par l’innovation, j’ai acquis des compétences solides en <strong>Vue.js, React.js, Laravel, Node.js, Flutter et Spring Boot</strong>, que j’applique avec rigueur et efficacité.</p>
+            <p>Autonome et rigoureux, je sais travailler en équipe et optimiser les performances des applications tout en garantissant leur sécurité. Toujours en veille technologique, je m’adapte rapidement aux nouvelles tendances et outils du développement.</p>
+            <p>Motivé à mettre mon expertise au service de votre entreprise, je serais ravi d’échanger avec vous pour discuter de ma contribution à vos projets.</p>
+            <p>Dans l’attente de votre retour, veuillez agréer, Madame, Monsieur, mes salutations distinguées.</p>
+        </div>
+
+        <div class="footer">
+            <p><strong>KPONSO Albéricq</strong></p>
+            <p class="signature">Candidat Développeur Full Stack</p>
+        </div>
+    </div>
+</body>
+<script>
+    document.querySelector("#cv").addEventListener("click", (e) => {
+      e.preventDefault();
+      window.print();
+    });
+  </script>
+</html>

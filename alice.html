@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Candidature - Développeur Full Stack</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+
+      .letter-container {
+        height: 297mm;
+        width: 210mm;
+        margin-left: auto;
+        margin-right: auto;
+        background-color: white;
+        overflow: hidden;
+        print-color-adjust: exact;
+        padding: 20px;
+      }
+
+      .header p,
+      .recipient p,
+      .subject p,
+      .body p {
+        margin: 10px 0;
+      }
+
+      .header {
+        text-align: left;
+        font-size: 14px;
+      }
+
+      .recipient {
+        text-align: right;
+        margin-top: 40px;
+        margin-bottom: 50px;
+      }
+
+      .subject {
+        margin-top: 20px;
+        font-weight: bold;
+        font-size: 16px;
+      }
+
+      .body {
+        margin-top: 30px;
+        font-size: 15px;
+        line-height: 1.6;
+      }
+
+      .body strong {
+        font-weight: bold;
+      }
+
+      .footer {
+        margin-top: 40px;
+        font-size: 14px;
+      }
+
+      .footer p {
+        text-align: left;
+      }
+
+      .footer .signature {
+        margin-top: 20px;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="letter-container" style="position: relative" id="cv">
+      <div class="recipient" style="margin-top: 0px">
+        <p>Cotonou,le 07 Mars 2025</p>
+      </div>
+      <div class="header">
+        <p><b>KPOTON Alice G.M.A. </b></p>
+        <p>mariellakpoton@gmail.com</p>
+        <p>01 57 07 19 13/ 01 97 94 92 31</p>
+        <p>Cotonou,Bénin</p>
+        <p>31,Bénin</p>
+      </div>
+
+      <p style="position: absolute; right: 150px">A</p>
+      <div class="recipient" style="margin-top: 60px">
+        <p><strong>   Monsieur le Directeur d'ALIBORA  </strong></p>
+      </div>
+
+      <div class="subject">
+        <p><strong>Objet :Demande de Stage professionnel </strong></p>
+      </div>
+
+      <div class="body">
+        <p>Monsieur le Directeur,</p>
+        <p>
+          Titulaire d’une licence en COMMERCE INTERNATIONAL et ayant acquis des compétences solides dans
+          mon domaine, je souhaite rejoindre votre agence afin de continuer à me
+          perfectionner et développer de nouvelles aptitudes professionnelles.
+        </p>
+       
+        <p>
+          Particulièrement attirée par votre entreprise et son environnement
+          dynamique, je suis convaincue que mon engagement, ma rigueur et ma
+          volonté d’apprentissage me permettront de m’intégrer rapidement et
+          d’apporter une contribution positive à votre équipe.
+        </p>
+        <p>
+            Je reste disponible pour un entretien à votre convenance afin d’échanger sur ma candidature et répondre à vos questions. Je vous remercie par avance pour l’attention portée à ma demande et me tiens à votre disposition pour toute information complémentaire..
+        </p>
+        <p>
+            Dans l’attente de votre retour, veuillez agréer, Monsieur le Directeur, l’expression de mes salutations distinguées
+        </p>
+      </div>
+
+      <div class="recipient">
+        <p><strong>KPOTON Alice</strong></p>
+      </div>
+    </div>
+  </body>
+  <script>
+    document.querySelector("#cv").addEventListener("click", (e) => {
+      e.preventDefault();
+      window.print();
+    });
+  </script>
+</html>
